@@ -1,5 +1,5 @@
 # Car Price Prediction
- predicting car prices based on Turbo.az data using XGBoost.
+ Scraped data from turbo.az and predicted car prices.
 
 ---
 
